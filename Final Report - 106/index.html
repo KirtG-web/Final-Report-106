@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="app.css" />
+</head>
+
+<body>
+    <main class="container-fluid d-flex flex-wrap p-0">
+        <!-- LEFT SIDE - Task List -->
+        <section id="list" class="col-md-8 p-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2 class="mb-0">Task List</h2>
+                <button id="btnDetails" class="btn btn-outline-primary">Load Tasks</button>
+            </div>
+            <div class="pending-task"></div>
+            <button id="btnDeleteAll" class="btn btn-danger mt-3">Delete All Tasks</button>
+        </section>
+
+        <!-- RIGHT SIDE - Task Form -->
+        <section id="form" class="col-md-4 p-4 border-start">
+            <h2>Create Task</h2>
+
+            <div class="mb-3">
+                <label for="txtTitle" class="form-label">Title</label>
+                <input type="text" class="form-control" id="txtTitle" />
+            </div>
+
+            <div class="mb-3">
+                <label for="txtDescription" class="form-label">Description</label>
+                <textarea class="form-control" id="txtDescription" rows="3"></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label for="selColor" class="form-label">Color</label>
+                <input type="color" class="form-control form-control-color" id="selColor" value="#000000" />
+            </div>
+
+            <div class="mb-3">
+                <label for="selDate" class="form-label">Date</label>
+                <input type="datetime-local" class="form-control" id="selDate" />
+            </div>
+
+            <div class="mb-3">
+                <label for="selStatus" class="form-label">Status</label>
+                <select class="form-control" id="selStatus">
+                    <option>New</option>
+                    <option>In Progress</option>
+                    <option>Finished</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="numBudget" class="form-label">Budget</label>
+                <input type="number" class="form-control" id="numBudget" />
+            </div>
+
+            <button id="btnSave" class="btn btn-primary w-100">Save Task</button>
+        </section>
+    </main>
+
+    <!-- JS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="task.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
